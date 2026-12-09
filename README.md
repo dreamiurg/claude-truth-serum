@@ -117,3 +117,7 @@ PRs with better truths welcome. PRs with worse truths also welcome; the bar is
 
 Not affiliated with Anthropic. Anthropic makes an excellent product. The
 product is also a hog. Both things are true, only one made the blog post.
+
+---
+
+Made by [@dreamiurg](https://dreamiurg.net) in Seattle. If this saved you some time, you can [buy me a coffee](https://ko-fi.com/dreamiurg).
